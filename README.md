@@ -4,6 +4,8 @@ A small Chrome extension that auto-clicks the "Skip Intro", "Skip Credits" and "
 
 Built because I got tired of reaching for the skip button every single episode. Now it does it for me. Always free, no ads, no tracking, no premium tier.
 
+![Crunchyroll Auto Skip](./docs/screenshot-hero.png)
+
 ## Features
 
 - Auto-skip **Intro** (Opening / OP)
@@ -23,6 +25,10 @@ Or load unpacked for development:
 2. Open `chrome://extensions`
 3. Enable Developer mode (top right)
 4. "Load unpacked" → select this folder
+
+## Features in detail
+
+![Features](./docs/screenshot-features.png)
 
 ## How it works
 
