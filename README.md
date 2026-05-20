@@ -15,7 +15,7 @@ Built because I got tired of reaching for the skip button every single episode. 
 
 ## Install
 
-[Get it on the Chrome Web Store](https://chromewebstore.google.com/) *(link added once approved)*
+[Get it on the Chrome Web Store](https://chromewebstore.google.com/detail/ihkjmclgmogcjfiepfaemhpmbkgicfga)
 
 Or load unpacked for development:
 
